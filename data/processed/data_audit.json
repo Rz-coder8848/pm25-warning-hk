@@ -1,0 +1,93 @@
+{
+  "rows": 46639,
+  "stations": 18,
+  "date_min": "2019-01-01",
+  "date_max": "2026-05-30",
+  "target_threshold": 25.0,
+  "target_rate_overall": 0.1514,
+  "target_rate_by_split": {
+    "test": 0.1413,
+    "train": 0.1555,
+    "val": 0.1459
+  },
+  "rows_by_split": {
+    "test": 9084,
+    "train": 31105,
+    "val": 6450
+  },
+  "target_rate_by_station": {
+    "CAUSEWAY BAY": 0.3416,
+    "CENTRAL": 0.2247,
+    "CENTRAL/WESTERN": 0.1488,
+    "EASTERN": 0.1096,
+    "KWAI CHUNG": 0.1212,
+    "KWUN TONG": 0.1302,
+    "MONG KOK": 0.2043,
+    "NORTH": 0.1112,
+    "SHAM SHUI PO": 0.1019,
+    "SHATIN": 0.0954,
+    "SOUTHERN": 0.0637,
+    "TAI PO": 0.1397,
+    "TAP MUN": 0.0892,
+    "TSEUNG KWAN O": 0.0874,
+    "TSUEN WAN": 0.1288,
+    "TUEN MUN": 0.2752,
+    "TUNG CHUNG": 0.1509,
+    "YUEN LONG": 0.1752
+  },
+  "missing_rate_pct": {
+    "pm25": 1.44,
+    "pm10": 1.49,
+    "no2": 0.86,
+    "nox": 6.46,
+    "o3": 0.92,
+    "so2": 0.91,
+    "co": 40.35,
+    "era5_t2m_mean": 0.0,
+    "era5_rh_mean": 0.0,
+    "era5_wind_mean": 0.0,
+    "era5_blh_mean": 6.82,
+    "era5_precip_sum": 0.0,
+    "nasa_t2m": 0.0,
+    "nasa_rh2m": 0.0,
+    "nasa_ws2m": 0.0,
+    "nasa_aod55": 0.0,
+    "cams_pm2_5": 47.38
+  },
+  "cams_vs_epd": {
+    "n_days": 1396,
+    "pearson_r": 0.6415,
+    "mae": 15.94,
+    "bias_obs_minus_cams": -15.69,
+    "period": [
+      "2022-08-04",
+      "2026-05-30"
+    ]
+  },
+  "era5_vs_nasa": {
+    "temperature": {
+      "n": 2708,
+      "pearson_r": 0.9912,
+      "mae": 1.23,
+      "bias_era5_minus_nasa": -1.2
+    },
+    "relative_humidity": {
+      "n": 2708,
+      "pearson_r": 0.8803,
+      "mae": 5.28,
+      "bias_era5_minus_nasa": 2.29
+    },
+    "wind_speed": {
+      "n": 2708,
+      "pearson_r": 0.8413,
+      "mae": 0.64,
+      "bias_era5_minus_nasa": 0.17
+    },
+    "pressure": {
+      "n": 2708,
+      "pearson_r": 0.9988,
+      "mae": 3.58,
+      "bias_era5_minus_nasa": 3.58
+    }
+  }
+}

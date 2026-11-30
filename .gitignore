@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+Thumbs.db
+.DS_Store
+
+# 可由 build_dataset.py 重新生成的大文件
+data/processed/model_dataset.csv
+
+# Open-Meteo / NASA 原始 JSON（整理后的 CSV 与日志已保留）
+data/raw/openmeteo_cams_raw.json
+data/raw/openmeteo_era5_raw.json
+data/raw/nasa_power_raw.json

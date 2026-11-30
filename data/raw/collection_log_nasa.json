@@ -1,0 +1,35 @@
+{
+  "source": "NASA POWER / MERRA-2",
+  "url": "https://power.larc.nasa.gov/api/temporal/daily/point",
+  "location": {
+    "lat": 22.32,
+    "lon": 114.17
+  },
+  "start": "20190101",
+  "end": "20260531",
+  "variables": [
+    "T2M",
+    "T2M_MAX",
+    "T2M_MIN",
+    "RH2M",
+    "WS2M",
+    "WD2M",
+    "PRECTOTCORR",
+    "PS",
+    "AOD_55"
+  ],
+  "rows": 2708,
+  "date_min": "2019-01-01",
+  "date_max": "2026-05-31",
+  "missing_rate_pct": {
+    "nasa_t2m": 0.0,
+    "nasa_t2m_max": 0.0,
+    "nasa_t2m_min": 0.0,
+    "nasa_rh2m": 0.0,
+    "nasa_ws2m": 0.0,
+    "nasa_wd2m": 0.0,
+    "nasa_precip": 0.0,
+    "nasa_ps": 0.0,
+    "nasa_aod55": 0.0
+  }
+}

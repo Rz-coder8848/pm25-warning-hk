@@ -1,0 +1,30 @@
+{
+  "source": "Hong Kong EPD Air Quality Monitoring Network",
+  "url": "https://cd.epic.epd.gov.hk/EPICDI/air/station/?lang=en",
+  "method": "HTTP GET form + POST CSV download",
+  "start": "2019/01/01",
+  "end": "2026/05/31",
+  "rows": 47632,
+  "stations": 18,
+  "date_min": "2019-01-01",
+  "date_max": "2026-05-31",
+  "missing_rate_pct": {
+    "so2": 0.98,
+    "nox": 6.55,
+    "no2": 0.92,
+    "co": 40.35,
+    "pm10": 2.06,
+    "o3": 0.99,
+    "pm25": 2.05
+  },
+  "parameters": [
+    "so2",
+    "nox",
+    "no2",
+    "co",
+    "pm10",
+    "o3",
+    "pm25"
+  ],
+  "note": "CO 原始单位为 10 μg/m³，已换算为 μg/m³；N.A. 转为空值。"
+}
