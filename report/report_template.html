@@ -523,7 +523,7 @@ python src/features.py</code></pre>
     </div>
 
     <h3>5.2 最佳模型的测试表现</h3>
-    <p>按验证集 PR-AUC 选出的随机森林，在测试集（9,084 个站点-日）上取得：<strong>Accuracy 0.881、Precision 0.570、Recall 0.650、F1 0.608、ROC-AUC 0.905、PR-AUC 0.610、Brier 0.089</strong>。若采用召回优先阈值 0.435，则 Recall 提升到 0.738，Precision 降至 0.510，F1 基本不变（0.603）。这意味着在健康预警场景中，可以通过多报约 280 次来少漏约 90 次超标事件，代价需要由使用者权衡。</p>
+    <p>按验证集 PR-AUC 选出的随机森林，在测试集（9,084 个站点-日）上取得：<strong>Accuracy 0.881、Precision 0.570、Recall 0.650、F1 0.608、ROC-AUC 0.905、PR-AUC 0.610、Brier 0.089</strong>。若采用召回优先阈值 0.435，则 Recall 提升到 0.738，Precision 降至 0.510，F1 基本不变（0.603）。这意味着在健康预警场景中，可以通过多报约 280 次来少漏约 110 次超标事件，代价需要由使用者权衡。</p>
     <div class="fig-grid">
       <figure>
         <img src="{{FIG11}}" alt="测试集混淆矩阵">
