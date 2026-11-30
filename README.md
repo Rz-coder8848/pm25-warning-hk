@@ -70,7 +70,7 @@ python src/train.py
 python src/make_figures.py
 
 # 生成自包含 HTML 报告
-python src/build_report.py --repo-url "https://gitee.com/your-account/pm25-warning-hk"
+python src/build_report.py --repo-url "https://github.com/Rz-coder8848/pm25-warning-hk"
 
 # 预测示例
 python src/predict.py --station "CAUSEWAY BAY" --date 2026-05-30
@@ -156,4 +156,4 @@ python src/predict.py --latest
 
 ## 9. 仓库
 
-代码仓库：`https://gitee.com/your-account/pm25-warning-hk`（推送后替换为实际地址）。
+代码仓库：`https://github.com/Rz-coder8848/pm25-warning-hk`
